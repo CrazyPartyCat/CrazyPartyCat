@@ -17,5 +17,5 @@ Here are some ideas to get you started:
 
 <u>Programming Languages I know</u>
 <br>
-<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Farchive.org%2Fservices%2Fimg%2FApplesoft_BASIC_Programming_Reference_Manual_Apple_Computer%2Ffull%2Fpct%3A200%2F0%2Fdefault.jpg&f=1&nofb=1&ipt=d638cfa60e21b927b7fec3c182a2c207a6e2dc2c9e20655619c2d56d0e02de52&ipo=images" alt="Applesoft Basic">
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Farchive.org%2Fservices%2Fimg%2FApplesoft_BASIC_Programming_Reference_Manual_Apple_Computer%2Ffull%2Fpct%3A200%2F0%2Fdefault.jpg&f=1&nofb=1&ipt=d638cfa60e21b927b7fec3c182a2c207a6e2dc2c9e20655619c2d56d0e02de52&ipo=images" alt="Applesoft Basic" width="10" heigth="25">
 <img src="https://www.freepnglogos.com/uploads/html5-logo-png/html5-logo-devextreme-multi-purpose-controls-html-javascript-3.png" alt="HTML, CSS, Javascript">
