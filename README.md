@@ -22,5 +22,6 @@ Here are some ideas to get you started:
 <!--- img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.PwTkFn11jp9zfFOYKmaEkgHaHa%3Fpid%3DApi&f=1&ipt=2408fec8eddc96bc84ca38d3f272594b8e7c12a925c394fccd98602cbd69b51c&ipo=images" alt="Python" title="Python" width="100" heigth="100" --->
 
 <u>Art Tools</u>
-<a>pixilart.com</a>for pixel art
-<img
+<br>
+<a>pixilart.com</a> for pixel art
+<img src="Party Cat.png" width="100" heigth="100">
